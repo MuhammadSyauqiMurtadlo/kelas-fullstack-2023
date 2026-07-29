@@ -1,0 +1,38 @@
+div {
+  width: 300px;
+  /* border: 15px solid rgb(0, 0, 0); */
+  padding: 50px;
+  margin: 20px;
+  text-align: center;
+
+}
+
+div {
+  border-style: dotted dashed solid double;
+  /* border-top-style: double;
+  border-right-style: groove;
+  border-bottom-style: ridge;
+  border-left-style: inset; */
+  border-width: 5px 10px 15px 20px;
+  /* border-top-width: 10px;
+  border-bottom-width: 10px; */
+  border-color: aqua rgb(255, 187, 0) rgb(32, 218, 131) rgb(38, 0, 255);
+
+}
+
+div {
+  /* padding-top: 5px;
+  padding-right: 10px;
+  padding-bottom: 15px;
+  padding-left: 20px; */
+  padding: 10px 100px 40px;
+  /* ?jika value dari property padding nya cuma ada 2 maka itu vertikal dan horizontal, jika valuenya ada 3 maka itu : Top - Horizontal - Bottom, dan jika valuenya ada 4 maka itu : Top - Right - Bottom - Left */
+}
+
+div {
+  /* margin-top: 50px;
+  margin-right: 50px;
+  margin-bottom: 50px;
+  margin-left: 50px; */
+  margin: 40px 5px;
+}

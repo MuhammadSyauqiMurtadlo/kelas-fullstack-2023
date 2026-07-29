@@ -1,0 +1,78 @@
+h1 {
+  text-align: center;
+}
+
+#container {
+  background-color: #003049;
+  width: 90%;
+  /* height: 500px; */
+  margin: 0 auto;
+  border: 5px solid #003049;
+  display: flex;
+  flex-direction: row;
+  /* direction=arah */
+  /* reverse=terbalik */
+  /* ! Flexbox : mengatur tataletak dalam satu dimensi, baik itu baris atau kolom */
+  justify-content: center;
+  align-items: center;
+  flex-wrap: wrap;
+  /* !Flex-wrap digunakan untuk menampilakn ukuran asli dari sebuah flex */
+  align-content: center;
+  /* ?Align-content: Cross Axis */
+
+}
+
+/* ?jika row akan mempertahankan width nya, dan jika column akan mempertahankan height nya */
+
+#container div {
+  width: 200px;
+  height: 200px;
+  flex-basis: 400px;
+}
+
+/* ?Main Axis : Horizonntal */
+/* ?Cross Axis : Vertikal  */
+/* ?Justify-Content : Horizontal */
+/* ?Align-Items : Vertikal */
+
+div:nth-of-type(1) {
+  /* align-self: flex-start; */
+  flex-grow: 1;
+  /* flex-shrink: 2; */
+}
+
+
+/* div:nth-of-type(2) {
+  align-self: center;
+} */
+
+/* div:nth-of-type(3) {
+  align-self: flex-end;
+} */
+
+/* div:nth-of-type(4) {
+  align-self: center;
+} */
+
+/* div:nth-of-type(5) {
+  align-self: flex-start;
+} */
+
+main {
+  width: 80%;
+  margin: 0 auto;
+  border: 5px solid black;
+  height: 500px;
+  display: flex;
+}
+
+main .sidebar {
+  background-color: #003049;
+  flex: 1 2 300px;
+  /* urutannya : grow - shrink - basis */
+}
+
+main .content {
+  background-color: aquamarine;
+  flex: 2 1 800px;
+}

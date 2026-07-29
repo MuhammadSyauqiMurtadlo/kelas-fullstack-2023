@@ -1,0 +1,29 @@
+/* Universal Selector */
+* {
+  background-color: #BFACE2;
+}
+
+/* HTML Selector */
+h1, h2, h3 {
+  color: #674188;
+  text-decoration: underline wavy red;
+  font-weight: bold;
+  letter-spacing: normal;
+  background-color: black;
+}
+
+span {
+  color: rgb(90, 172, 205);
+  font-weight: bold;
+
+}
+
+/* ID Selector */
+#list2 {
+  color: red;
+}
+
+/* Class Selector */
+.mark {
+  background-color: aquamarine;
+}

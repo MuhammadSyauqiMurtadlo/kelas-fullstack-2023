@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+    <style>
+      /* DESCENDANT SELECTOR */
+      .jokes > p {
+        color: aqua;
+        font-size: 150%;
+      }
+
+      .jokes > p:hover {
+        cursor: pointer;
+        text-decoration: underline;
+      }
+      /* Direct Descendant Selector : > digunakan agar yang terkena style adalah tag P yang ada dibawahnya */
+
+      section button:hover {
+        background-color: #362fd9;
+      }
+      /* Pseudo Class */
+
+      a + button {
+        background-color: rgb(17, 180, 58);
+      }
+      /* Ajdacent Selector : + digunakan agar tag yg ada disampingnya yg terkena style */
+
+      section:nth-of-type(3) {
+        background-color: yellow;
+      }
+      /* Pseudo Class */
+
+      input[type="password"] {
+        color: blue;
+      }
+      /* Atribute Selector */
+
+      section h3::after {
+        content: "*";
+      }
+
+      section h3::first-letter {
+        font-size: x-large;
+        color: rgb(235, 235, 28);
+      }
+
+      section h3::first-line {
+        background-color: #2fb7d9;
+      }
+      /* Pseudo Element */
+    </style>
+  </head>
+  <body>
+    <input type="text" placeholder="" value="" name="" />
+    <input type="password" placeholder="" value="" name="" />
+    <button>Search</button>
+    <h1>Kumpulan Joke bapak-bapak :</h1>
+    <hr />
+    <section class="jokes">
+      <h3>Udang kalau dari cirebon namanya udang rebon, kalau dari inggris ? Udang robin !</h3>
+      <p>Di publish oleh : <span>Jhon</span></p>
+      <button>vote+</button>
+      <div>
+        <p>Lorem ipsum dolor, sit amet consectetur adipisicing elit. Exercitationem, numquam.</p>
+      </div>
+    </section>
+
+    <hr />
+    <section class="jokes">
+      <h3>Alat masak apa yang suka kesel ? paan cii !</h3>
+      <p>Di publish oleh : <span>Kevin</span></p>
+      <button>vote+</button>
+    </section>
+    <hr />
+    <section class="jokes">
+      <h3>Gula gula apa yang bukan gula merah ? gula aren't !</h3>
+      <p>Di publish oleh : <span>Alex</span></p>
+      <button>vote+</button>
+    </section>
+    <hr />
+    <p>Joke ini semata mata hanya ingin menghibur bapak pribadi saja, bukan untuk kalian para pendengar</p>
+    <a href="#">Link</a>
+    <button>kirim</button>
+  </body>
+</html>

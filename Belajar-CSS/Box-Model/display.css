@@ -1,0 +1,23 @@
+h1 {
+  background-color: aquamarine;
+  border: 2px solid black;
+  width: 500px;
+  padding: 100px;
+  margin: 50px;
+  /* display: none; */
+  display: inline-block;
+  text-align: center;
+  /* ?inline-block adalah element yang bisa kita manipulasi padding, margin, dan width seperti block tapi dengan posisi yang sama seperti inline */
+}
+
+/* !Blok bisa dimodivikasi secara padding, margin, dan width hehe... */
+
+span {
+  /* background-color: gray; */
+  border: 2px solid black;
+  /* width: 500px;  : width di inline tidak ada pengaruhnya*/
+  padding: 100px;
+  margin: 50px;
+}
+
+/* !inline hanya bisa dimodivikasi secara horizontal saja (kanan dan kiri saja) */

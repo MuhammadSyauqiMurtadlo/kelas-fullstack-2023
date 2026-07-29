@@ -1,0 +1,23 @@
+* {
+  margin: 0;
+  padding: 0;
+}
+
+h2 {
+  color: rgb(34, 14, 148);
+  font-size: x-large;
+  font-family: 'Franklin Gothic Medium';
+  background-color: rgb(244, 177, 199);
+  text-align: center;
+}
+
+button {
+  color: blueviolet;
+  background-color: yellow;
+  margin-top: 2rem;
+}
+
+p {
+  color: white;
+  background-color: turquoise;
+}
